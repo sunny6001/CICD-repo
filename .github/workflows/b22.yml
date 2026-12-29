@@ -20,3 +20,8 @@ jobs:
           ls -l
           docker build -t my-image:latest .
           docker images 
+
+      - name: tag docker image
+        run: |
+          docker tag my-image 447567360368.dkr.ecr.ap-south-1.amazonaws.com/ecr-repo:latest
+          docker images
