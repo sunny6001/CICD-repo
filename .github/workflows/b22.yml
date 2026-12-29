@@ -9,8 +9,11 @@ jobs:
       - name: git clone
         run: | 
           git clone https://github.com/sunny6001/CICD-repo.git
-          cd CICD-repo
             
 
-      - name: docker version
-        run: docker --version  
+      - name: create docker image
+        run: |
+          cd CICD-repo 
+          ls -l
+          docker build -t my-image:latest .
+          docker images
