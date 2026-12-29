@@ -1,6 +1,9 @@
 name: My Workflow 
 
-on: workflow_dispatch 
+on:
+  push:
+    branches:
+      - main
 
 jobs:
   build:
@@ -16,4 +19,4 @@ jobs:
           cd CICD-repo 
           ls -l
           docker build -t my-image:latest .
-          docker images
+          docker images 
