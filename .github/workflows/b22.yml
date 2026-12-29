@@ -1,0 +1,10 @@
+name: My Workflow 
+
+on: workflow_dispatch
+
+jobs:
+  addition:
+    runs-on: ubuntu-latest
+    steps:
+      - name: addition of 2 numbers
+        run: expr 10 + 20
