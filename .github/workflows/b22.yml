@@ -11,3 +11,10 @@ jobs:
     steps:
       - name: addition of 2 numbers
         run: expr 10 + 20
+
+
+  subtraction:
+    runs-on: ubuntu-latest
+    steps:
+      - name: subtraction of 2 numbers
+        run: expr 20 - 8
