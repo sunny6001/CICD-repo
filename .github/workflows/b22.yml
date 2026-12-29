@@ -7,7 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: git clone
-        run: git clone https://github.com/sunny6001/CICD-repo.git
+        run: | 
+          git clone https://github.com/sunny6001/CICD-repo.git
+          cd CICD-repo
+            
 
-      - name: verify git clone
-        run: ls -la CICD-repo  
+      - name: docker version
+        run: docker --version  
