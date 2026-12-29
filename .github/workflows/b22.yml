@@ -1,20 +1,13 @@
 name: My Workflow 
 
-on: 
-  push:
-    branches:
-      - main
+on: workflow_dispatch 
 
 jobs:
-  addition:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: addition of 2 numbers
-        run: expr 10 + 20
+      - name: git clone
+        run: git clone https://github.com/sunny6001/CICD-repo.git
 
-
-  subtraction:
-    runs-on: ubuntu-latest
-    steps:
-      - name: subtraction of 2 numbers
-        run: expr 20 - 8
+      - name: verify git clone
+        run: ls -la CICD-repo  
